@@ -43,3 +43,7 @@ _build
 
 **/assets/
 artifacts/
+
+# Teaser figure files are tracked (with Git LFS, see .gitattributes)
+!teaser/**/*.pkl
+!teaser/**/*.npz

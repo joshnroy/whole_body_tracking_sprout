@@ -16,3 +16,9 @@
 *.hdr filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
 *.jit filter=lfs diff=lfs merge=lfs -text
+
+# Teaser figure (Blender scene, poses and rendered frames), stored with Git LFS
+teaser/**/*.blend filter=lfs diff=lfs merge=lfs -text
+teaser/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+teaser/**/*.npz filter=lfs diff=lfs merge=lfs -text
+teaser/**/*.exr filter=lfs diff=lfs merge=lfs -text
